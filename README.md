@@ -1,2 +1,2 @@
 # Python-Projects
-This repository has a collection of my Python projects, scripts, and small apps. It shows my learning, practice, and mini-projects to understand Python, improve my skills, and share knowledge with others who want to learn programming.
+This repository has my Python projects, small scripts, and apps. I use it to practice, learn new things, and share my mini-projects with anyone who wants to learn Python.
